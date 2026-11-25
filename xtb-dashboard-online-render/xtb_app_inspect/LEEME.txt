@@ -1,0 +1,3 @@
+V64 - SUBIDAS/BAJADAS
+
+Esta versión usa Yahoo Finance directamente para calcular la variación diaria de cada posición. El precio/valor/P&G de Diageo y BAT sigue protegido desde el Excel de XTB. El CVR US931CVR0133 no se muestra. Ejecuta run.bat.
