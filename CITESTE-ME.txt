@@ -1,0 +1,25 @@
+BOLSA DASHBOARD - versiunea cu crypto, evolutie si import ZIP
+
+PORNIRE
+1. Python 3 trebuie sa fie instalat (la instalare bifeaza "Add Python to PATH").
+2. Prima data: deschide un terminal in acest folder si ruleaza:  pip install -r requirements.txt
+3. Dublu-click pe run.bat. Se deschide serverul; intra in browser la http://127.0.0.1:8787
+   Preturile se actualizeaza singure la 20 de secunde (TradingView / Yahoo / Google Finance).
+
+CUM INTRODUCI DATE NOI
+- Butonul EXCEL      : import complet. Poti trage direct ZIP-ul descarcat de la XTB (cu ambele conturi, actiuni + crypto).
+- Butonul EXCEL DIA  : extras nou (o luna, o zi). Accepta tot ZIP-ul sau fisiere .xlsx separate.
+- Dupa import apare un mesaj jos, in pagina, cu cate operatiuni noi s-au adaugat. Importul repetat NU dubleaza nimic.
+
+CE ESTE NOU
+- CRYPTO: pozitiile din contul crypto apar in tabel (filtrul CRYPTO), cu pret live de pe Yahoo (BTC-USD etc.) convertit in EUR.
+- EVOLUTIE: butonul "EVOLUCION" arata, de la prima operatiune pana azi, lunar: depuneri, cumparari, vanzari, dividende,
+  profit realizat si totaluri cumulate, plus un grafic. Datele sunt in ledger.json (toate extrasele importate, fara dubluri).
+- CASH DISPONIBIL se calculeaza acum din toate operatiunile din ledger.json, nu doar din ultimul extras.
+- Corectat: importul zilnic nu mai ignora comentariile XTB noi de tip "OPEN BUY SAB.ES 10 @ 3.6290".
+
+ATENTIE
+- In istoric lipseste perioada 22.09.2026 - 23.10.2026. Pana importi un extras pentru ea, cash-ul si
+  "capital neto in bolsa" din septembrie-octombrie pot fi usor decalate.
+- Folderul backup/ contine istoricul complet original si starea originala.
+- Nu am putut testa preturile live (mediul meu nu are internet); importul, ledger-ul si evolutia sunt testate cu datele tale.
